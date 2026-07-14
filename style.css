@@ -1,0 +1,358 @@
+*{
+    margin: 0;
+    border: 0;
+    font-family: Netflix Sans, Helvetica Neue, Segoe UI, Roboto, Ubuntu, sans-serif;
+     
+    
+}
+
+body{
+   
+}
+
+.body1{
+    background-image: url("./images/netflix\ bg\ image.png");
+    height: 700px;
+}
+   
+.image1{
+    margin-left: 150px;
+    padding-top: 20px;
+   
+}
+
+.navbar{
+    display: flex;
+    justify-content:space-between;
+ 
+   
+}
+
+.dropdown{
+    padding-right: 80px;
+    justify-content: space-evenly;
+}
+
+.center{
+    text-align: center;
+    color: white;
+    margin-top: 200px;
+}
+
+ .center h1{
+    font-size: 80px;
+}
+
+.label{
+    text-align: center;
+}
+
+.form-floating{
+    width: 500px;
+    margin-left: 200px;
+}
+
+.email{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.netflix-btn{
+    background: #e50914;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    font-size: 24px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-right: 200px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    transition: background 0.3s ease;
+}
+
+.netflix-btn:hover{
+    background: #c11119;
+}
+
+.netflix-btn span{
+    font-size: 22px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+.trending{
+    padding:60px 8%;
+    background-color: #000;
+}
+
+.trending h2{
+    font-size:32px;
+    margin-bottom:30px;
+    color: white;
+}
+
+.trending-container{
+    display:flex;
+    gap:25px;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.trending-container::-webkit-scrollbar{
+    display:none;
+}
+
+.movie-card{
+    position:relative;
+    flex-shrink:0;
+    transition:0.3s;
+}
+
+.movie-card img{
+    width:220px;
+    height:320px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.movie-card:hover{
+    transform:scale(1.08);
+}
+
+.rank{
+    position:absolute;
+    left:-20px;
+    bottom:20px;
+    font-size:120px;
+    font-weight:900;
+    color:black;
+    -webkit-text-stroke:3px white;
+}
+
+body{
+    background:#000;
+    color:white;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.reasons{
+    padding:60px 8%;
+    background-color: #000;
+}
+
+.reasons h2{
+    font-size:32px;
+    margin-bottom:25px;
+    color: white;
+}
+
+.reasons-container{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.reason-card{
+    min-height:280px;
+    padding:25px;
+    border-radius:20px;
+    position:relative;
+
+    background:linear-gradient(
+        135deg,
+        #1e2a78,
+        #2a1a4f,
+        #3a1530
+    );
+
+    transition:0.3s ease;
+}
+
+.reason-card:hover{
+    transform:translateY(-8px);
+}
+
+.reason-card h3{
+    font-size:28px;
+    margin-bottom:15px;
+    color: white;
+}
+
+.reason-card p{
+    color:#d3d3d3;
+    line-height:1.6;
+    font-size:18px;
+}
+
+.icon{
+    position:absolute;
+    right:20px;
+    bottom:20px;
+    font-size:50px;
+}
+
+body{
+    background:#000;
+    font-family:Arial, sans-serif;
+}
+
+.faq{
+    width:100%;
+    
+    color:white;
+    background-color: #000;
+}
+
+.faq h2{
+    font-size:2rem;
+    margin-bottom:20px;
+    font-weight:bold;
+}
+
+.faq-item{
+    background:#2d2d2d;
+    padding:25px 30px;
+    margin-bottom:8px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.faq-item:hover{
+    background:#414141;
+}
+
+.faq-item span{
+    font-size:1.5rem;
+}
+
+.plus{
+    font-size:3rem;
+    font-weight:300;
+}
+
+.footer{
+    background:#000;
+    color:#b3b3b3;
+    padding:70px 10%;
+    font-family:Arial, sans-serif;
+}
+
+.footer-top{
+    text-align:center;
+    color:#fff;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.email-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:60px;
+}
+
+.email-box input{
+    width:500px;
+    height:60px;
+    padding:0 15px;
+    font-size:18px;
+    background:#111;
+    border:1px solid #666;
+    color:#fff;
+    border-radius:4px;
+}
+
+.email-box button{
+    background:#e50914;
+    color:#fff;
+    border:none;
+    padding:0 30px;
+    font-size:24px;
+    font-weight:600;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.email-box button:hover{
+    background:#c11119;
+}
+
+.questions{
+    margin-bottom:40px;
+}
+
+.questions a{
+    color:#b3b3b3;
+}
+
+.footer-links{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:40px;
+    margin-bottom:40px;
+}
+
+.column{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.column a{
+    color:#b3b3b3;
+    font-size:14px;
+}
+
+.language select{
+    background:#111;
+    color:#fff;
+    border:1px solid #666;
+    padding:10px 20px;
+    border-radius:4px;
+    margin-bottom:30px;
+}
+
+.country{
+    margin-bottom:30px;
+    font-size:14px;
+}
+
+.captcha{
+    font-size:13px;
+    color:#8c8c8c;
+}
+
+@media(max-width:768px){
+
+    .email-box{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .email-box input{
+        width:100%;
+    }
+
+    .footer-links{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
